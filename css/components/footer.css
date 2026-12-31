@@ -1,0 +1,80 @@
+
+.shopsphere-footer {
+    background-color: var(--bg-secondary);
+    border-top: 1px solid var(--border-color);
+    padding-top: 60px;
+    margin-top: 80px;
+}
+
+.footer-socials span {
+    min-width: 32px;
+    min-height: 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: default;
+}
+
+@media (max-width: 576px) {
+    .shopsphere-footer {
+        padding-top: 40px;
+        margin-top: 56px;
+    }
+
+    .footer-bottom {
+        margin-top: 28px;
+    }
+}
+
+.footer-brand {
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 16px;
+}
+
+.footer-brand i {
+    color: var(--color-primary);
+}
+
+.footer-description {
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+.shopsphere-footer h6 {
+    color: var(--text-primary);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.shopsphere-footer ul li {
+    margin-bottom: 12px;
+}
+
+.shopsphere-footer ul a {
+    color: var(--text-secondary);
+    transition: color var(--transition);
+}
+
+.shopsphere-footer ul a:hover {
+    color: var(--color-primary);
+}
+
+.footer-socials {
+    display: flex;
+    gap: 18px;
+}
+
+.footer-socials a,
+.footer-socials span {
+    color: var(--text-secondary);
+    font-size: 1.3rem;
+}
+
+.footer-bottom {
+    border-top: 1px solid var(--border-color);
+    margin-top: 40px;
+    padding: 24px 0;
+    text-align: center;
+    color: var(--text-secondary);
+}

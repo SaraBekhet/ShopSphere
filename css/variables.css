@@ -1,0 +1,26 @@
+
+:root {
+    /* Brand */
+    --color-primary: #6366F1;
+    --color-primary-hover: #4F46E5;
+
+    /* Status */
+    --color-success: #22C55E;
+    --color-danger: #EF4444;
+    --color-warning: #F59E0B;
+
+    /* Typography */
+    --font-primary: 'Inter', sans-serif;
+
+    /* Layout */
+    --container-width: 1320px;
+    --navbar-height: 76px;
+
+    /* Borders */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+
+    /* Effects */
+    --transition: 0.3s ease;
+}

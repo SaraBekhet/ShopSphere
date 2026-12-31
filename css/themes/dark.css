@@ -1,0 +1,22 @@
+
+[data-theme="dark"] {
+    color-scheme: dark;
+
+    --color-primary: #818CF8;
+    --color-primary-hover: #A5B4FC;
+    --color-on-primary: #0B0F19;
+    --color-success: #4ADE80;
+    --color-danger: #F87171;
+    --color-warning: #FBBF24;
+
+    --bg-primary: #0B0F19;
+    --bg-secondary: #111827;
+    --bg-tertiary: #1F2937;
+
+    --text-primary: #F9FAFB;
+    --text-secondary: #9CA3AF;
+
+    --border-color: #374151;
+
+    --surface-hover: #1F2937;
+}

@@ -1,0 +1,115 @@
+
+.shopsphere-navbar {
+    min-height: var(--navbar-height);
+    background-color: var(--bg-secondary);
+    border-bottom: 1px solid var(--border-color);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.shopsphere-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-primary);
+    font-size: 1.4rem;
+    font-weight: 800;
+}
+
+.brand-icon {
+    color: var(--color-primary);
+    font-size: 1.6rem;
+}
+
+.shopsphere-navbar .nav-link {
+    color: var(--text-secondary);
+    font-weight: 500;
+    transition: color var(--transition);
+}
+
+.shopsphere-navbar .nav-link:hover {
+    color: var(--color-primary);
+}
+
+.shopsphere-navbar .nav-link.active {
+    color: var(--color-primary);
+    font-weight: 750;
+}
+
+.shopsphere-navbar .nav-link.active::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 2px;
+    margin-top: 5px;
+    border-radius: 999px;
+    background: var(--color-primary);
+}
+
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.nav-action {
+    position: relative;
+    border: none;
+    background: transparent;
+    color: var(--text-primary);
+    font-size: 1.2rem;
+    width: 44px;
+    height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+}
+
+.nav-counter {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+    font-size: 10px;
+    min-width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+}
+
+.navbar-toggler {
+    color: var(--text-primary);
+    border-color: var(--border-color);
+    width: 44px;
+    height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 991px) {
+    .navbar-actions {
+        margin-top: 15px;
+        padding-bottom: 15px;
+    }
+}
+
+.shopsphere-navbar > .container-custom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: inherit;
+}
+
+.shopsphere-navbar .navbar-brand {
+    margin-right: 0;
+}
+
+.shopsphere-navbar .navbar-toggler {
+    flex-shrink: 0;
+    margin-left: auto;
+}
